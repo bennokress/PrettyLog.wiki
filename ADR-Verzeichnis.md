@@ -8,16 +8,7 @@ Referenz: Wo Herkunftsticket und ADR auseinandergehen, gilt die ADR.
 
 | Nr. | Titel | Herkunft |
 | --- | --- | --- |
-| | | |
-
-<!--
-Noch keine Entscheidung getroffen. Die erste ADR ersetzt die leere Zeile durch:
-
-| [[ADR 0001]] | <Titel> | [#7](https://github.com/bennokress/PrettyLog/issues/7) |
-
-Der Abschnitt "Abgelöste Entscheidungen" bleibt leer, bis eine ADR als Ganzes ersetzt wird, und wird
-dann mit Aufzählungspunkten gefüllt.
--->
+| [[ADR 0001]] | Das Paket liefert keine Log-Targets | [#16](https://github.com/bennokress/PrettyLog/issues/16), [#61](https://github.com/bennokress/PrettyLog/issues/61) |
 
 ## Abgelöste Entscheidungen
 
@@ -28,4 +19,4 @@ _(noch keine)_
 
 ## Verwandte Vorgänge
 
-_(hier stehen die Wayfinder-Maps und Specs, aus denen die Entscheidungen stammen)_
+- [Review 2026-10, area: Security](https://github.com/bennokress/PrettyLog/issues/8)
