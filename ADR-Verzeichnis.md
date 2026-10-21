@@ -10,6 +10,7 @@ Referenz: Wo Herkunftsticket und ADR auseinandergehen, gilt die ADR.
 | --- | --- | --- |
 | [[ADR 0001]] | Das Paket liefert keine Log-Targets | [#16](https://github.com/bennokress/PrettyLog/issues/16), [#61](https://github.com/bennokress/PrettyLog/issues/61) |
 | [[ADR 0002]] | Die App legt ihre Log-Level selbst fest | [#22](https://github.com/bennokress/PrettyLog/issues/22) |
+| [[ADR 0003]] | Die App legt ihre Log-Kategorien selbst fest | [#68](https://github.com/bennokress/PrettyLog/issues/68) |
 
 ## Abgelöste Entscheidungen
 
