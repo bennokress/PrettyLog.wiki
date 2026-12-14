@@ -15,7 +15,7 @@ Issue; was keinen hat, steht hier.
 | --- | --- |
 | Architekturentscheidungen und ihr Verzeichnis | dieses Wiki |
 | Tasks, Recherche-Aufträge, Entscheidungs-Tickets, Specs, Wayfinder-Maps | Issue |
-| Begriffsglossar | nur lokal, neben dem Code, nicht versioniert |
+| Begriffsglossar | `GLOSSARY.md` neben dem Code, versioniert |
 | Recherche-Befunde | als Auflösungs-Kommentar am jeweiligen Recherche-Ticket |
 
 **Warum Recherche-Befunde nicht hierher gehören.** Ein Befund ist eine Momentaufnahme mit Datum: Er
@@ -90,10 +90,8 @@ entsprechenden Status und wird nie gelöscht.
 | aus dem Code hierher | gar nicht, der Code nennt nur die Kennung im Klartext |
 | von hier auf das Glossar | gar nicht, es liegt nicht im Repository |
 
-**Auf das Begriffsglossar wird nie verwiesen.** Es ist gitignoriert und liegt nur auf dem Rechner
-des Betreuers, ein Link darauf wäre für jeden anderen eine Sackgasse. Eine ADR benutzt die
-vereinbarten Begriffe einfach, und wo eine Definition gebraucht wird, steht sie ausgeschrieben in
-der ADR.
+**Eine ADR benutzt die Begriffe des Glossars.** `GLOSSARY.md` liegt versioniert im Repository des
+Codes. Wo eine Definition für die Entscheidung wichtig ist, steht sie ausgeschrieben in der ADR.
 
 **Nackte Verweise funktionieren hier nicht.** GitHub verlinkt in Wikis weder `#75` noch `GH-75` noch
 eine nackte URL. Jeder Verweis nach draußen muss als vollständiger Markdown-Link ausgeschrieben
